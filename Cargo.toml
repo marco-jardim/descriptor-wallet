@@ -23,12 +23,12 @@ amplify_derive = "2.4.3"
 slip132 = "0.3.2"
 strict_encoding = { version = "1.2", features = ["miniscript", "derive"] } # TODO: Make strict encoding optional and decrease MSRV
 bitcoin = "0.26"
-miniscript = { version = "5.1", features = ["compiler"] }
+miniscript = { version = "9.2", features = ["compiler"] }
 electrum-client = { version = "0.6", optional = true }
 serde_crate = { package = "serde", version = "1", features = ["derive"], optional = true }
 serde_with = { version = "1.5", features = ["hex"], optional = true }
 lazy_static = "1.4"
-regex = "1.4" # TODO: Remove dependency
+regex = "1.5" # TODO: Remove dependency
 chrono = "0.4"
 
 [dev-dependencies]
